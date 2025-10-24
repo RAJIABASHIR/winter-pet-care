@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+html,
+body,
+#root {
+  background: #fff;
+  color: #0f172a;
+}

@@ -1,0 +1,74 @@
+[
+{
+"serviceId": 1,
+"serviceName": "Winter Coat Fitting for Dogs",
+"providerName": "PawCare Studio",
+"providerEmail": "info@pawcare.com",
+"price": 25,
+"rating": 4.9,
+"slotsAvailable": 4,
+"description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+"image": "/winter.png",
+"category": "Clothing"
+},
+{
+"serviceId": 2,
+"serviceName": "Winter Grooming & Paw Treatment",
+"providerName": "CozyPets Grooming",
+"providerEmail": "hello@cozypets.com",
+"price": 30,
+"rating": 4.8,
+"slotsAvailable": 3,
+"description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+"image": "/paw.png",
+"category": "Grooming"
+},
+{
+"serviceId": 3,
+"serviceName": "Heated Bed Rental (Weekly)",
+"providerName": "WarmPaws Rentals",
+"providerEmail": "rentals@warmpaws.com",
+"price": 18,
+"rating": 4.7,
+"slotsAvailable": 8,
+"description": "Rent a vet-approved heated bed to keep seniors extra cozy.",
+"image": "/vecteezy.png",
+"category": "Comfort"
+},
+{
+"serviceId": 4,
+"serviceName": "Snow Walk Bootie Fitting",
+"providerName": "TrailTails",
+"providerEmail": "fit@trailtails.com",
+"price": 20,
+"rating": 4.6,
+"slotsAvailable": 5,
+"description": "Perfect bootie sizing + anti-slip pads for icy sidewalks.",
+"image": "/clothes.png",
+"category": "Clothing"
+},
+{
+"serviceId": 5,
+"serviceName": "Hydration & Skin Check",
+"providerName": "VetWell Clinic",
+"providerEmail": "care@vetwell.com",
+"price": 35,
+"rating": 4.9,
+"slotsAvailable": 2,
+"description": "Dry air checkup: hydration plan + nose/paw moisturizers.",
+"image": "/medical.png",
+"category": "Health"
+},
+{
+"serviceId": 6,
+"serviceName": "Indoor Enrichment Session",
+"providerName": "HappyNest",
+"providerEmail": "hi@happynest.com",
+"price": 22,
+"rating": 4.5,
+"slotsAvailable": 6,
+"description": "Cold-day boredom busters: snuffle mats, puzzles, gentle agility.",
+"image": "/play.png",
+"category": "Activity"
+}
+]
