@@ -1,16 +1,17 @@
-# React + Vite
+Winter Pet Care App
+A cozy, minimalist single-page application that helps pet parents keep their furry friends warm, safe, and healthy during winter. Browse local services, winter clothing, expert tips, and book protected “Service Details” — all with a friendly, responsive UI.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Tech Stack:
+1.Vite + React
+2.React Router
+3.Firebase(app,auth)
+4.Tailwind CSS + DaisyUI
+5.AOS(on-scroll animations)
+6.Swiper(hero slider)
+7.react-hot-toast
+8.react-icons
 
-Currently, two official plugins are available:
+Winter Pet Care App
+\*\* Github link- https://github.com/programming-hero-web-course2/b12-a9-firesheild-RAJIABASHIR
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+\*\*live link- https://pet-care-in-winter.netlify.app
