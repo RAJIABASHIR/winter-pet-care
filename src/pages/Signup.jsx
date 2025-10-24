@@ -111,7 +111,7 @@ export default function Signup() {
                     id="signup-password"
                     className="input input-bordered w-full h-12 bg-white pr-12 rounded-[10px] focus:outline-none"
                     type={showPwd ? "text" : "password"}
-                    placeholder="Create a password"
+                    placeholder=""
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     autoComplete="new-password"
