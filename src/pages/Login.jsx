@@ -37,9 +37,7 @@ export default function Login() {
 
   return (
     <div className="container mx-auto px-4 py-10 max-w-md">
-      {/* Gradient frame */}
       <div className="rounded-2xl p-[2px] bg-gradient-to-r from-indigo-500 via-sky-500 to-fuchsia-500 shadow-xl">
-        {/* White inner card */}
         <div className="rounded-2xl bg-white p-6 md:p-8 text-slate-800">
           <div className="text-center">
             <h1 className="text-3xl font-extrabold">Login</h1>
@@ -49,7 +47,6 @@ export default function Login() {
           </div>
 
           <form onSubmit={onSubmit} className="space-y-6 mt-6">
-            {/* Email with gradient ring wrapper */}
             <div>
               <label
                 htmlFor="login-email"
@@ -70,8 +67,6 @@ export default function Login() {
                 />
               </div>
             </div>
-
-            {/* Password with SVG eye toggle */}
             <div>
               <div className="flex items-center justify-between mb-2">
                 <label
@@ -111,7 +106,6 @@ export default function Login() {
                     title={showPwd ? "Hide password" : "Show password"}
                   >
                     {showPwd ? (
-                      // Eye OFF
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="h-5 w-5 opacity-80"
@@ -139,7 +133,6 @@ export default function Login() {
                         />
                       </svg>
                     ) : (
-                      // Eye ON
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="h-5 w-5 opacity-80"
@@ -167,14 +160,10 @@ export default function Login() {
                 </div>
               </div>
             </div>
-
-            {/* Submit: gradient button */}
             <button className="btn w-full h-12 border-0 text-white font-semibold bg-gradient-to-r from-indigo-500 to-sky-500 hover:opacity-90">
               Login
             </button>
           </form>
-
-          {/* Divider */}
           <div className="flex items-center gap-3 my-6">
             <div className="h-px flex-1 bg-slate-200" />
             <span className="text-xs uppercase tracking-wider opacity-70">
@@ -182,7 +171,6 @@ export default function Login() {
             </span>
             <div className="h-px flex-1 bg-slate-200" />
           </div>
-          {/* Social */}
 <button
   onClick={googleLogin}
   type="button"
@@ -196,10 +184,6 @@ export default function Login() {
   />
   <span className="font-medium">Continue with Google</span>
 </button>
-
-   
-
-          {/* Footer link */}
           <p className="text-center text-sm mt-6">
             Don’t have an account?{" "}
             <Link to="/signup" className="link link-primary">
