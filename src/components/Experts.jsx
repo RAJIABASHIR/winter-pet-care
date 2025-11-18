@@ -5,8 +5,6 @@ const vets = [
   { name: "Dr. North", role: "Dermatology",   img: "/user3.jpg" },
   { name: "Dr. Aurora",role: "Nutrition",     img: "/user4.jpg" },
 ];
-
-
   return (
     <section className="mt-12" data-aos="zoom-in">
       <h2 className="text-2xl font-bold mb-4">Meet Our Expert Vets</h2>

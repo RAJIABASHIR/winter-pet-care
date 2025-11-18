@@ -3,7 +3,6 @@ import { useAuth } from "../hooks/auth-context";
 
 export default function Navbar() {
   const { user, logout } = useAuth();
-
   return (
     <div className="navbar bg-white border-b border-slate-200 sticky top-0 z-50">
       <div className="navbar-start">
